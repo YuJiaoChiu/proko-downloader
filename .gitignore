@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Config (contains user-specific paths)
+proko_downloader_config.json
+
+# Cookies (sensitive)
+cookies.json
+*.cookies
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
